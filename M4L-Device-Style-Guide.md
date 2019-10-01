@@ -9,5 +9,5 @@ Just for my own notes + if it's helpful for anyone else, here are the consistent
 - color: F5D328 / 0.961 0.827 0.157 1.000
 
 ### `live.` objects
-### live.toggle
+#### live.toggle
 - rounded-ness of box corners: 6
