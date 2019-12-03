@@ -1,0 +1,4 @@
+- i’d love to have parity between the i2c ecosystem and the m4l toolkit — JF is a strong attractor, but I’d love to see an ansible controller, w/ (for standard and synth!), etc
+- i have a teletype + MP-like device that couldn’t be released until the simultaneous messages fix
+- I want to finalize the style guide to encourage contributions
+- less concepts (w/crow support) m4l device nearly done
